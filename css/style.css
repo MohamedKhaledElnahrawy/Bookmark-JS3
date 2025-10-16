@@ -1,0 +1,114 @@
+/* Global Style */
+body {
+  position: relative;
+  font-family: "PT Sans Caption", sans-serif;
+  background-color: #f7ecde;
+}
+body::selection {
+  background-color: #fec260;
+}
+h1 {
+  font-family: "Pacifico", cursive;
+}
+h2 {
+  font-family: "Righteous", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.btn-color {
+  background-color: #d1512d;
+}
+
+/* start section */
+
+.head h1 {
+  width: fit-content;
+  font-size: 50px;
+}
+.head {
+  border-bottom: 2px dotted black;
+}
+.head h1::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  left: 0;
+  top: 60%;
+  background-color: #fec260;
+  z-index: -1;
+}
+.bookmark-title h2 {
+  width: fit-content;
+  background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.bookmark-title h2::selection {
+  color: black;
+}
+.form {
+  border-bottom: 2px dotted black;
+}
+
+td {
+  vertical-align: middle;
+}
+.visit-btn {
+  background-color: #9eb23b;
+  transition: all 0.5s;
+}
+.visit-btn:hover {
+  background-color: #8a9e23 !important;
+  border-color: #6e8018 !important;
+}
+.delete-btn {
+  background-color: #eb1d36;
+  transition: all 0.5s;
+}
+.delete-btn:hover {
+  background-color: #d30820 !important;
+  border-color: #ba081d !important;
+}
+.form-control:focus {
+  border-color: #d99c39;
+  box-shadow: 0 0 0 0.25rem #fec26055;
+}
+.sub-button {
+  transition: all 0.5s;
+}
+.sub-button:hover {
+  background-color: #bb4120 !important ;
+  border-color: #a03315 !important;
+}
+
+/* alert */
+.alert-box {
+  width: 30%;
+}
+.alert-box .shapes .circle {
+  width: 20px;
+  height: 20px;
+}
+.alert-box .shapes .circle1 {
+  background-color: #f15f5d;
+}
+.alert-box .shapes .circle2 {
+  background-color: #febe2e;
+}
+
+.alert-box .shapes .circle3 {
+  background-color: #4db748;
+}
+.alert-box .text p {
+  width: 90%;
+}
+.alert-section {
+  background-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.433),
+    rgba(0, 0, 0, 0.433)
+  );
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMark</title>
+    <!-- Main Font -->
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Second Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <!-- third Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- Bootstrab CSS -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Main File CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+  
+</head>
+
+<body>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="head mb-5 pb-5 ">
+                    <h1 class="position-relative mx-auto">Bookmarker</h1>
+                </div>
+                <div class="bookmark-title text-center">
+                    <h2 class="fs-4 mx-auto">
+                        <i class="fa-solid fa-bookmark"></i>
+                        Bookmark your favorite sites
+                        <i class="fa-solid fa-bookmark"></i>
+                    </h2>
+                </div>
+                <div class="form fw-bold py-3 position-relative mb-3 ">
+
+                    <div class="mb-3">
+                        <i class="fa-solid fa-book-bookmark pe-2"></i>
+                        <label for="siteNameInput" class="form-label">Site Name</label>
+                        <input oninput="validateSiteName()" type="text" class="form-control bookmark" id="siteNameInput"
+                            placeholder="BookmarkName">
+                    </div>
+                    <div class="mb-3">
+                        <i class="fa-solid fa-link pe-2"></i>
+                        <label for="siteUrlInput" class="form-label">Site URL</label>
+                        <input oninput="validateSitelUrl()" type="text" class="form-control website" id="siteUrlInput"
+                            placeholder="Website URL">
+                    </div>
+                    <button type="button" class="btn btn-color sub-button text-white d-flex px-5 mx-auto mt-4 mb-2"
+                        onclick="addData()">Submit</button>
+                </div>
+                <table class="table my-4">
+                    <thead>
+                        <tr class="text-center">
+                            <th scope="col">Index</th>
+                            <th scope="col">Website Name</th>
+                            <th scope="col">Visit</th>
+                            <th scope="col">Delete</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bodyContent">
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="alertCont" class=" alert-section w-100 h-100 d-flex justify-content-center align-items-center position-absolute  top-0 start-0 d-none ">
+            <div class="alert-box rounded-2 mx-auto bg-white py-3" id="alertBox" >
+                <div class="container">
+                    <div class="head-alert d-flex justify-content-between align-items-center ">
+                        <div class="shapes d-flex">
+                            <div class="circle circle1  rounded-circle me-2"></div>
+                            <div class="circle circle2  rounded-circle me-2"></div>
+                            <div class="circle circle3  rounded-circle me-2"></div>
+                        </div>
+                        <button onclick=" closeWindow()" class="btn border-0" id="closeBtn">
+                            <i class="fa-solid fa-xmark close fs-3"></i>
+                        </button>
+                    </div>
+                    <div class="text">
+                        <p class="fw-bold ">Site Name or Url is not valid, Please follow the rules below :</p>
+                    </div>
+                    <div class="inform">
+                        <div class="siteNameInfo d-flex align-items-center my-3 ">
+                            <i class="fa-regular fa-circle-right me-2 text-danger ">
+                            </i>
+                            <p class="mb-0"> Site name must contain at least 3 characters</p>
+                        </div>
+                        <div class="siteUrlInfo d-flex align-items-center ">
+                            <i class="fa-regular fa-circle-right me-2 text-danger">
+                            </i>
+                            <p class="mb-0"> Site URL must be a valid one
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- bootstrap js -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- main JS -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
+<link rel="stylesheet" href="">
